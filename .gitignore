@@ -1,0 +1,23 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# Generated MATLAB files
+/slprj/
+/codegen/
+/matlab/slprj/
+/matlab/codegen/
+
+# Local copies of external toolboxes
+rvctools/
+rvctools.zip
+
+# Local workspace snapshots
+/matlab.mat
+/matlab/matlab.mat
+
+# Windows / macOS files
+Thumbs.db
+Desktop.ini
+.DS_Store
