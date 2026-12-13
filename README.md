@@ -4,6 +4,16 @@ MATLAB simulation of a SCARA robot performing a conveyor-based assembly task, co
 
 Developed by **Dimitrios Psarras** for a university Robotics course (2026).
 
+## Result snapshot
+
+The **12 s simulated assembly cycle** combines piecewise quintic motion, analytical inverse kinematics, and DMP adaptation. The plot compares the training trajectory with the adapted end-effector trajectories for two displaced assembly targets. In the separate pose experiment, the targets also rotate by **+20°** and **−25°**.
+
+![End-effector position from the training trajectory and two DMP adaptations](media/dmp-training-vs-adapted-trajectories.jpg)
+
+*Position adaptation in simulation, from Figure 12 of the [technical report](docs/report.pdf#page=20).*
+
+[Watch the DMP animation](media/scara_animation_part2_dmp.mp4) · [See the position experiment in MATLAB](matlab/run_dmp_position.m)
+
 ## Overview
 
 The robot picks up a moving component from conveyor A, transfers it to a second component on conveyor B, performs a 90-degree assembly rotation, releases the assembled component, and returns to its initial pose.
@@ -86,7 +96,7 @@ The numerical sampling interval is **0.001 s**. Animation displays a subsampled 
 
 Read the [technical report](docs/report.pdf) for the mathematical derivation and submitted simulation results.
 
-![SCARA simulation preview](media/scara\_animation\_preview.png)
+![SCARA simulation preview](media/scara_animation_preview.png)
 
 * [Baseline animation](media/scara_animation.mp4)
 * [DMP animation](media/scara_animation_part2_dmp.mp4)
