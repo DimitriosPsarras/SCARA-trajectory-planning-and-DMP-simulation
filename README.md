@@ -4,6 +4,16 @@ MATLAB simulation of a SCARA robot performing a conveyor-based assembly task, co
 
 Developed by **Dimitrios Psarras** for a university Robotics course (2026).
 
+## Nominal 3D assembly trajectory
+
+The plot follows the end effector through the simulated pickup, transfer, assembly, and return. This nominal Cartesian path provides the reference for the adaptation experiment below.
+
+![Nominal 3D Cartesian trajectory of the SCARA end effector](media/nominal-cartesian-trajectory.jpg)
+
+*Nominal trajectory from Figure 6 of the [technical report](docs/report.pdf#page=12).*
+
+[Run the nominal trajectory in MATLAB](matlab/run_baseline.m) · [Watch the baseline animation](media/scara_animation.mp4)
+
 ## Result snapshot
 
 The **12 s simulated assembly cycle** combines piecewise quintic motion, analytical inverse kinematics, and DMP adaptation. The plot compares the training trajectory with the adapted end-effector trajectories for two displaced assembly targets. In the separate pose experiment, the targets also rotate by **+20°** and **−25°**.
